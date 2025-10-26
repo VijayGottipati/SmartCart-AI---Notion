@@ -1,0 +1,16 @@
+# Core dependencies
+requests>=2.31.0
+pydantic>=2.0.0
+asyncio
+
+# Browser automation
+browser-use>=1.0.0
+
+# Translation services
+deepl>=1.0.0
+
+# Notion MCP integration (via Manus API)
+# Note: Manus API integration uses requests library (already included above)
+
+# Optional: For enhanced Notion integration
+# notion-client>=2.0.0  # Uncomment if direct Notion API access is needed
